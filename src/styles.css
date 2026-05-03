@@ -1,0 +1,43 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #333;
+}
+.logo {
+  width: 150px;
+}
+button {
+  background: #3FAE49;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+h2 {
+  color: #3FAE49;
+  margin-bottom: 10px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+input, textarea {
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #3FAE49;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+footer {
+  margin-top: 40px;
+  text-align: center;
+  background: #f5f5f5;
+  padding: 15px;
+}
