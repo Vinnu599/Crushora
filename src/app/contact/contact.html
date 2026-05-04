@@ -1,19 +1,24 @@
-<div class="contact">
-  <h2>Contact Us</h2>
-  <form>
-    <label>Name:</label>
-    <input type="text" placeholder="Your Name" />
+<section class="contact">
+  <h2>Get in Touch</h2>
+  <form (ngSubmit)="sendMessage()" #contactForm="ngForm">
+  <label>Name:</label>
+  <input type="text" [(ngModel)]="contact.name" name="name" required />
 
-    <label>Email:</label>
-    <input type="email" placeholder="Your Email" />
+  <label>Email:</label>
+  <input type="email" [(ngModel)]="contact.email" name="email" required />
 
-    <label>Message:</label>
-    <textarea placeholder="Your Message"></textarea>
+  <label>Contact Number:</label>
+  <input type="tel" [(ngModel)]="contact.phone" name="phone" required />
 
-    <button type="submit">Send</button>
-  </form>
+  <label>Message:</label>
+  <textarea [(ngModel)]="contact.message" name="message" required></textarea>
 
-  <p>Or reach us directly:</p>
-  <p>WhatsApp: +91-XXXXXXXXXX</p>
-  <p>Email: hello@crushora.in</p>
-</div>
+  <button type="submit">Send Message</button>
+</form>
+
+  <div class="contact-info">
+    <p>📍 Pendurthi, Andhra Pradesh</p>
+    <p>📞 +91‑7075109259</p>
+    <!-- <p>✉️ hello@crushora.in</p> -->
+  </div>
+</section>

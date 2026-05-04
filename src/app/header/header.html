@@ -1,9 +1,18 @@
-<header>
-  <img src="assets/logo.png" alt="Crushora Logo" class="logo"/>
-  <nav>
-    <a routerLink="/">Home</a>
-    <a routerLink="/menu">Menu</a>
-    <a routerLink="/about">About</a>
-    <a routerLink="/contact">Contact</a>
+<header (click)="closeMenuOutside($event)">
+  <div class="logo">
+    <a routerLink="/"><img src="assets/logo.png" alt="Crushora Logo" /></a>    
+  </div>
+
+  <!-- Hamburger toggle button -->
+  <button class="menu-toggle" (click)="toggleMenu()">
+    @if (!menuOpen) { ☰ } @else { ✖ }
+  </button>
+
+  <!-- Navigation links -->
+  <nav [class.open]="menuOpen">
+    <a routerLink="/" (click)="closeMenu()">Home</a>
+    <a routerLink="/menu" (click)="closeMenu()">Menu</a>
+    <a routerLink="/about" (click)="closeMenu()">About</a>
+    <a routerLink="/contact" (click)="closeMenu()">Contact</a>
   </nav>
 </header>
